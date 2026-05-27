@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #f8e7ff, #e0f7fa);
+    color: #4a2c6d;
+    overflow-x: hidden;
+}
+
+/* ヘッダー */
+header {
+    background: rgba(255, 182, 193, 0.95);
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+}
+header h1 {
+    font-size: 3rem;
+    background: linear-gradient(90deg, #ff8ac8, #9b7eff, #7ed6ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ネオンテキスト */
+.neon-text {
+    color: #ff6bcb;
+    text-shadow: 0 0 15px #ff9df2;
+    font-size: 1.8rem;
+}
+
+/* アーティストグリッド */
+.artist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+.artist-card {
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(255, 140, 200, 0.3);
+    transition: all 0.4s;
+    text-align: center;
+}
+.artist-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(155, 126, 255, 0.4);
+}
+.artist-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+.artist-card h3 {
+    padding: 15px;
+    margin: 0;
+    color: #6a4fa8;
+}
+
+/* チケット */
+.ticket-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+.ticket-card {
+    background: white;
+    border: 3px solid #c8a2ff;
+    border-radius: 25px;
+    padding: 30px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(200, 162, 255, 0.2);
+}
+.ticket-card.featured {
+    border-color: #ff8ac8;
+    box-shadow: 0 15px 40px rgba(255, 140, 200, 0.4);
+}
+.price {
+    font-size: 2.5rem;
+    color: #ff6bcb;
+    margin: 15px 0;
+}
+
+h2 {
+    text-align: center;
+    color: #6a4fa8;
+    margin: 50px 0 30px;
+}
+
+button {
+    background: #ff8ac8;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    background: #ff6bcb;
+    transform: scale(1.05);
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255, 182, 193, 0.3);
+}

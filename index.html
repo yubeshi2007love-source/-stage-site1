@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>K-POP MUSIC FESTIVAL</title>
+
+<style>
+body {
+    background:black;
+    color:white;
+    font-family:Arial;
+    margin:0;
+    line-height:1.7;
+}
+
+/* ヘッダー */
+header {
+    background:#111;
+    text-align:center;
+    padding:20px;
+}
+
+/* ナビ */
+nav a {
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover {
+    color:#00ffff;
+}
+
+/* セクション */
+section {
+    padding:50px 30px;
+}
+
+/* グリッド */
+.artist-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:40px;
+}
+
+/* カード */
+.artist-card {
+    background:#111;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(255,255,255,0.1);
+}
+
+/* 画像 */
+.artist-card img {
+    width:100%;
+    max-width:300px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+/* ホバー */
+.artist-card img:hover {
+    transform:scale(1.05);
+}
+
+/* グループ名 */
+.artist-card h3 {
+    margin-top:20px;
+    font-size:28px;
+    color:#00ffff;
+}
+
+/* 説明文 */
+.artist-card p {
+    text-align:left;
+    font-size:14px;
+    color:#ddd;
+}
+
+/* ボタン */
+button {
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    background:#00ffff;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:8px;
+}
+
+button:hover {
+    opacity:0.8;
+}
+
+footer {
+    text-align:center;
+    padding:20px;
+    background:#111;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>K-POP MUSIC FESTIVAL</h1>
+
+<nav>
+<a href="#artists">ARTISTS</a>
+<a href="#schedule">SCHEDULE</a>
+<a href="#ticket">TICKET</a>
+</nav>
+
+<p>2026.8.15 - 17 / TOKYO</p>
+</header>
+
+<!-- アーティスト -->
+<section id="artists">
+
+<h2 style="text-align:center;">FEATURED ARTISTS</h2>
+
+<div class="artist-grid">
+
+<!-- LUMIERE -->
+<div class="artist-card">
+<img src="images/performers/photo1.jpg" alt="LUMIERE">
+
+<h3>LUMIERE</h3>
+
+<p>
+透き通るような歌声と、上品でやわらかな雰囲気を持つ清楚系ガールズグループ。<br><br>
+
+白と水色を基調にした制服風スタイリングと、儚くも洗練された世界観で注目を集めている。<br><br>
+
+繊細なピアノサウンドや爽やかなシンセを取り入れた楽曲では、“青春”“初恋”“夢”をテーマに、透明感あふれる感情を表現。<br><br>
+
+ナチュラルな魅力と丁寧なボーカルワーク、息の合ったパフォーマンスで多くのファンを惹きつけている。<br><br>
+
+ステージでは清純で幻想的なオーラを放ちながら、普段は親しみやすく優しい雰囲気も人気。<br><br>
+
+「清純なのに芯が強い」――そんな魅力を持つ次世代の清楚系アイドルグループ。
+</p>
+</div>
+
+<!-- VANTA -->
+<div class="artist-card">
+<img src="images/performers/photo2.jpg" alt="VANTA">
+
+<h3>VANTA</h3>
+
+<p>
+圧倒的なビジュアルと爆発的なエネルギーで注目を集める、新人K-POPボーイズグループ。<br><br>
+
+重厚感のあるHIPHOPやEDMサウンドを武器に、デビュー直後とは思えない完成度の高いパフォーマンスを披露している。<br><br>
+
+鋭くキレのあるダンス、低音ラップとハイトーンボーカルの対比、そして攻撃的なステージ演出が最大の魅力。<br><br>
+
+“反抗”“情熱”“自分らしさ”をテーマに、強いメッセージ性を持つ世界観を展開している。<br><br>
+
+ステージではカリスマ性あふれるクールな姿を見せる一方、普段は仲の良い自然体な空気感とのギャップも話題。<br><br>
+
+荒々しさと洗練さを兼ね備えた、今もっとも勢いのある新人ナムジャグループ。
+</p>
+</div>
+
+<!-- POPPY -->
+<div class="artist-card">
+<img src="images/performers/photo3.jpg" alt="POPPY">
+
+<h3>POPPY</h3>
+
+<p>
+弾けるような笑顔とカラフルな魅力で人気を集める、ハッピーコンセプトのガールズグループ。<br><br>
+
+ポップで中毒性のあるサウンドと、見ているだけで元気になれる明るいパフォーマンスが特徴。<br><br>
+
+ハートやリボンを取り入れたキュートな衣装、真似したくなるポイントダンス、愛嬌たっぷりのステージ演出でファンを魅了している。<br><br>
+
+楽曲では“ときめき”“友情”“恋する気持ち”をテーマに、甘く爽やかな世界観を展開。<br><br>
+
+エネルギッシュで親しみやすいキャラクターと、メンバー同士の仲の良さも人気の理由。<br><br>
+
+まるで炭酸みたいにシュワっと弾ける、ハッピーオーラ全開のアイドルグループ。
+</p>
+</div>
+
+<!-- KIZUNA -->
+<div class="artist-card">
+<img src="images/performers/photo4.jpg" alt="KIZUNA">
+
+<h3>KIZUNA</h3>
+
+<p>
+メンバー全員が日本人で構成された、実力派K-POPスタイルのボーイズグループ。<br><br>
+
+日本人ならではの繊細な感性と、韓国式トレーニングで磨かれた完成度の高いパフォーマンスを兼ね備えている。<br><br>
+
+エモーショナルなメロディとスタイリッシュなサウンドを軸に、“限界を超える挑戦”をテーマとした世界観を展開。<br><br>
+
+力強さと儚さを行き来する表現力、揃ったダンスライン、洗練されたビジュアルが高く評価されている。<br><br>
+
+ステージではクールで近寄りがたいほどのオーラを放ちながら、普段は仲の良い自然体な姿とのギャップも魅力。<br><br>
+
+国内外で注目を集める、次世代を代表する日本人ナムジャグループ。
+</p>
+</div>
+
+<!-- NOCTIS -->
+<div class="artist-card">
+<img src="images/performers/photo5.jpg" alt="NOCTIS">
+
+<h3>NOCTIS</h3>
+
+<p>
+デビュー7年目を迎えた、圧倒的な実力と品格を兼ね備えるベテランK-POPボーイズグループ。<br><br>
+
+クラシック音楽をモチーフにした壮大な世界観と、長年磨き上げられた完成度の高いステージで人気を集めている。<br><br>
+
+オーケストラサウンドやピアノ、ストリングスを取り入れた楽曲では、“運命”“孤独”“永遠”といったドラマチックなテーマを表現。<br><br>
+
+成熟したボーカルと深みのある感情表現、芸術作品のような演出がグループの大きな魅力となっている。<br><br>
+
+クラシカルなスーツスタイルと気品あふれる存在感は、まさに“舞台の主役”。<br><br>
+
+安定感と挑戦心を兼ね備えた、唯一無二のベテランナムジャグループ。
+</p>
+</div>
+
+<!-- VELORA -->
+<div class="artist-card">
+<img src="images/performers/photo6.jpg" alt="VELORA">
+
+<h3>VELORA</h3>
+
+<p>
+洗練されたオーラと大人っぽい魅力を兼ね備えた、お姉さん系ガールズグループ。<br><br>
+
+落ち着きのあるビジュアルと余裕を感じさせるパフォーマンスで、多くのファンを魅了している。<br><br>
+
+チル系ポップやR&Bをベースにした心地よいサウンドを中心に、“自信”“駆け引き”“自由な恋”をテーマにした楽曲を展開。<br><br>
+
+シンプルながら高級感のあるスタイリングと、しなやかで色気のあるダンスも大きな魅力となっている。<br><br>
+
+ステージではクールで圧倒的な存在感を放ちながら、普段は面倒見が良く親しみやすい一面も人気。<br><br>
+
+“憧れのお姉さん”のような空気感を持つ、上品で華やかなアイドルグループ。
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- スケジュール -->
+<section id="schedule">
+
+<h2 style="text-align:center;">SCHEDULE</h2>
+
+<div style="text-align:center;">
+<p>8/15：LUMIERE / VANTA</p>
+<p>8/16：POPPY / KIZUNA</p>
+<p>8/17：NOCTIS / VELORA</p>
+</div>
+
+</section>
+
+<!-- チケット -->
+<section id="ticket">
+
+<h2 style="text-align:center;">TICKET</h2>
+
+<div style="text-align:center;">
+<p>1日券：¥12,800</p>
+<p>3日通し券：¥32,800</p>
+
+<button onclick="alert('チケット販売準備中です！')">
+チケット詳細へ
+</button>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 K-POP MUSIC FESTIVAL</p>
+</footer>
+
+</body>
+</html>
